@@ -1,19 +1,19 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.instagram.com%2Fp%2FDcJ50c4yB24%2F",A Fazenda ao vivo
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logomarca_da_Record_(2023).webp",A Fazenda ao vivo
 https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/3788d350fa80b200bb0f49f4da647f2f/error.txt
 
-#EXTINF:-1 tvg-logo="https://pt.wikipedia.org/wiki/Special:Redirect/file/Logotipo_da_Record.png",RECORD TV
-https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Band_2026_logo.png",Band
+https://ed7e0629f99122d9f38c8033b2b023dd.sv-nl-07-cloudfront-net.lat/stream/8c52f15c506772f6472debca9f848d8a/error.txt
 
-#EXTINF:-1,Globo RJ
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/TV_Globo_logo_(April_2025).png",Globo RJ
 https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/9f3e9bd937259a6898735fd5397c7ccb/error.txt
 
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.prev.png",Globo SP
-https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/78c263d6bf3ced70dd790f85d8d0e8de/error.txt
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logomarca_da_Record_(2023).webp",RECORD TV
+https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/RedeTV!_2019_logo.png",REDETV!
+https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/e646519914d5d7ff8693abbb83b2684d/error.txt
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_do_SBT_(2025).png",SBT
 https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/a2c44f8956a47204c1b402fae3c9f2fa/error.txt
-
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/redetv.prev.png",REDETV!
-https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/e646519914d5d7ff8693abbb83b2684d/error.txt
