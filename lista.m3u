@@ -9,5 +9,11 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1,Globo RJ
 https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/9f3e9bd937259a6898735fd5397c7ccb/error.txt
 
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.prev.png",Globo SP
+https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/78c263d6bf3ced70dd790f85d8d0e8de/error.txt
+
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_do_SBT_(2025).png",SBT
 https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/a2c44f8956a47204c1b402fae3c9f2fa/error.txt
+
+#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/redetv.prev.png",REDETV!
+https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/e646519914d5d7ff8693abbb83b2684d/error.txt
