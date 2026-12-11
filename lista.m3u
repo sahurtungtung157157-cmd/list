@@ -11,3 +11,6 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_do_SBT_(2025).png",SBT
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/840254a95bac6a1f369b4d9641ef4dfa.webp",CinePix
+https://stream.ads.ottera.tv/cl/261211dce2tngaq9mc73eng93g/1920x1080_6046040_3_f.m3u8?i=728_6178
