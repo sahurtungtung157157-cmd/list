@@ -7,7 +7,7 @@ https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/3788
 https://ed7e0629f99122d9f38c8033b2b023dd.sv-nl-07-cloudfront-net.lat/stream/8c52f15c506772f6472debca9f848d8a/error.txt
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/TV_Globo_logo_(April_2025).png",Globo RJ
-https://brflix.online/api/stream-proxy?url=http%3A%2F%2Fapontaaimeupatrao.lat%3A80%2Flive%2F65689527%2F29278256%2F231461.m3u8
+http://apontaaimeupatrao.lat:80/live/65689527/29278256/231461.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logomarca_da_Record_(2023).webp",RECORD TV
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
