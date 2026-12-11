@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logomarca_da_Record_(2023).webp",A Fazenda ao vivo
-https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/3788d350fa80b200bb0f49f4da647f2f/error.txt
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Band_2026_logo.png",Band
-https://ed7e0629f99122d9f38c8033b2b023dd.sv-nl-07-cloudfront-net.lat/stream/8c52f15c506772f6472debca9f848d8a/error.txt
-
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/TV_Globo_logo_(April_2025).png",Globo RJ
 http://apontaaimeupatrao.lat:80/live/65689527/29278256/231461.m3u8
 
