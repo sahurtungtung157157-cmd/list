@@ -14,3 +14,6 @@ https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/840254a95bac6a1f369b4d9641ef4dfa.webp",CinePix
 https://stream.ads.ottera.tv/cl/261211dce2tngaq9mc73eng93g/1920x1080_6046040_3_f.m3u8?i=728_6178
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN
+http://170.83.16.50/AXN/index.m3u8
