@@ -17,3 +17,6 @@ https://stream.ads.ottera.tv/cl/261211dce2tngaq9mc73eng93g/1920x1080_6046040_3_f
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN
 http://170.83.16.50/AXN/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/4c0a3c36-894f-457a-8a6d-28c8c2fe5699/band_rs_150x150.jpg",Band
+https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
