@@ -13,7 +13,7 @@ http://apontaaimeupatrao.lat:80/live/65689527/29278256/231461.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/RedeTV!_2019_logo.png",REDETV!
-https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/e646519914d5d7ff8693abbb83b2684d/error.txt
+https://stream.esemrede.com.br/live/redetves.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_do_SBT_(2025).png",SBT
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
