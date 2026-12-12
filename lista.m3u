@@ -21,5 +21,5 @@ http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.ketv.com.br/__l5e/assets-v1/4c0a3c36-894f-457a-8a6d-28c8c2fe5699/band_rs_150x150.jpg",Band
 https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
 
-#EXTINF:-1 tvg-id="lch79" tvg-name="Megapix FHD" tvg-logo="https://prombuxs.com/genial/filmes-e-series/Megapix.png" group-title="Filmes & Séries",Megapix FHD
-http://growbook.top:80/20264971122150/0110544001/128640.ts
+#EXTINF:-1 tvg-id="br#megapix-hd" tvg-name="MEGAPIX 4K" tvg-logo="https://img.onetv.plus/icones_channels/MEGAPIX_HD.png" group-title="CANAIS 4K",MEGAPIX 4K
+http://minhamelhordns.vip:80/72984463/42823855/231465
